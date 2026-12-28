@@ -22,9 +22,14 @@ English UI (`ButtonConfig_EN.xml`):
 
 ![Samsung Smart Remote GUI - English](<picture/GUI Screenshot 2026 EN.png>)
 
+## Requirements
+
+- **Python** `Python 3`
+- **websocket** `sudo apt install python3-websocket`
+
 ## Getting started
 
-- Requirements: Python 3 with Tkinter (everything else is standard library). `start.sh` uses the system Python because Tk 8.6 renders color emoji natively in button text.
+- Tkinter is included in the standard Python on most Linux systems. `start.sh` uses the system Python because Tk 8.6 renders color emoji natively in button text.
 - Adjust `GUI/ButtonConfig*.xml` if needed (TV IP, app name, buttons, window width).
 - On the first connect the TV shows an approval popup — confirm it once; the token is then saved and reused.
 - Run with `./start.sh`.
