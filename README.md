@@ -30,10 +30,11 @@ English UI (`ButtonConfig_EN.xml`):
 
 ## Getting started
 
-- `start.sh` uses the system Python because Tk 8.6 renders color emoji natively in button text.
 - Adjust `GUI/ButtonConfig*.xml` if needed (TV IP, app name, buttons, window width).
-- On the first connect the TV shows an approval popup — confirm it once; the token is then saved and reused.
 - Run with `./start.sh`.
+- On the first connect the TV shows an approval popup — confirm it once; the token is then saved and reused.
+
+Note: `start.sh` uses the system Python because Tk 8.6 renders color emoji natively in button text.
 
 ## Documentation
 
