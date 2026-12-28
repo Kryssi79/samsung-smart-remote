@@ -25,11 +25,12 @@ English UI (`ButtonConfig_EN.xml`):
 ## Requirements
 
 - **Python** `Python 3`
+- **Tkinter** (for the GUI) `sudo apt install python3-tk`
 - **websocket** `sudo apt install python3-websocket`
 
 ## Getting started
 
-- Tkinter is included in the standard Python on most Linux systems. `start.sh` uses the system Python because Tk 8.6 renders color emoji natively in button text.
+- `start.sh` uses the system Python because Tk 8.6 renders color emoji natively in button text.
 - Adjust `GUI/ButtonConfig*.xml` if needed (TV IP, app name, buttons, window width).
 - On the first connect the TV shows an approval popup — confirm it once; the token is then saved and reused.
 - Run with `./start.sh`.
