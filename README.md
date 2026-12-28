@@ -1,6 +1,19 @@
 # Samsung Smart Remote
 
-A Tkinter remote-control GUI for Samsung Smart TVs (Tizen) over the local network — no SmartThings cloud required.
+TV-Fernbedienung mit grafischer Benutzeroberfläche für Samsung Smart-TVs — Verbindung direkt über
+das lokale Netzwerk, ohne SmartThings-Cloud. Ein Samsung Smart TV (Tizen) im **selben LAN** wie der
+Rechner ist Voraussetzung, z. B. eine Samsung 2020er-TU-Serie.
+
+Getestet wurde es mit einem Samsung Smart TV 6 Series, Modell `GU55TU6979UXZG` (Baujahr 2020).
+
+## Kompatibilität
+
+Theoretisch funktioniert das Tool auf jedem Samsung Smart TV (Tizen), der im selben LAN die
+LAN-Remote-Schnittstellen bereitstellt: WebSocket-Remote auf Port 8002 und REST-API auf Port 8001.
+Das trifft auf die Samsung-Tizen-Serien ab den 2016er-Modellen zu (z. B. TU- und neuere Reihen,
+dazu QLED-/NLED-Modelle). Die konkrete Testbasis ist der Samsung 6 Series 55
+(`GU55TU6979UXZG`, Baujahr 2020) — andere Modelle sind nicht getestet. Geräte vor der Tizen-Ära
+und Nicht-Samsung-Fernseher werden nicht unterstützt.
 
 ## Features
 
