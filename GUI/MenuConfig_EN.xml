@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  MenuConfig.xml - the menu items of the Samsung Smart Remote GUI
+  ===============================================================
+  Very easy to extend: just add one <item> line.
+
+  Menu items (action):
+  * action="connect" -> connect to the TV (exactly like the
+                       "Connect to TV" button from the ButtonConfig.xml)
+  * action="reload"  -> reload the GUI (ButtonConfig.xml + this
+                       file) - WITHOUT restarting the program
+  * action="exit"    -> quit the tool
+
+  Separator (without action):
+  * <separator/>   (or an <item> without an action attribute)
+
+  A new menu element: <item id="..." label="..." action="..."/>
+-->
+<menu>
+  <item id="connect" label="Connect to TV" action="connect"/>
+  <item id="reload" label="Reload GUI" action="reload"/>
+  <separator/>
+  <item id="exit" label="Quit" action="exit"/>
+</menu>

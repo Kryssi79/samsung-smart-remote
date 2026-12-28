@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ButtonConfig.xml - alle przyciski interfejsu Samsung Smart Remote GUI
+  ============================================================
+
+  Sekcje i przyciski są tutaj dowolne:
+  * kolejność <section>  = kolejność sekcji w oknie
+  * kolejność <button>   = kolejność przycisków w sekcji
+  * columns="2"          = przyciski w wierszu (0/brak = wszystkie w jednym wierszu)
+  * width="14"           = szerokość przycisku (w znakach)
+  * color="#rrggbb"      = kolor przycisku (opcjonalnie)
+  * font="Blobmoji, 16"  = domyślna czcionka dla WSZYSTKICH przycisków tej
+                           sekcji (opcjonalnie; własny font="..."
+                           na przycisku nadpisuje czcionkę sekcji)
+
+  Akcje przycisków:
+  * action="connect"  -> przycisk połączenia (dostaje diodę statusu zieloną/czerwoną)
+  * action="key"      -> wysyła klawisz z key="..."
+  * action="TvApp"    -> uruchamia aplikację TV przez REST (:8001);
+                         AppID="..." to identyfikator aplikacji Samsung
+                         (opcjonalnie Name="..." dla komunikatu statusu).
+
+  <settings> (opcjonalne, wszystko ma wartości domyślne):
+  * tv_ip     docelowy adres IP telewizora  (domyślnie: 192.168.178.40)
+  * app       nazwa aplikacji dla okna potwierdzenia na TV (domyślnie: TVRemoteCtrl)
+  * key_pause pauza między klawiszami w s (domyślnie: 0.25)
+  * listen    sekundy oczekiwania na zezwolenie TV (domyślnie: 60)
+  * WinWidth  szerokość okna w pikselach (domyślnie: 0 = okno dopasowuje się
+              do szerokości sekcji; np. WinWidth="900" ustawia 900 pikseli)
+-->
+<config>
+  <settings tv_ip="192.168.178.40" app="TVRemoteCtrl" key_pause="0.25" WinWidth="560" listen="60"/>
+
+  <section id="verbindung" label=" Połączenie z TV ">
+    <button id="connect" label="Połącz z TV" action="connect" led="true"/>
+  </section>
+
+  <section id="power" label=" Sygnał ">
+    <button id="power"   label="Power"   action="key" key="KEY_POWER" color="#c0392b"/>
+    <button id="source"  label="Source"  action="key" key="KEY_SOURCE"/>
+  </section>
+
+  <section id="volume" label=" Głośność ">
+    <button id="vol_minus" label="- Głośność" action="key" key="KEY_VOLDOWN"/>
+    <button id="vol_plus"  label="+ Głośność" action="key" key="KEY_VOLUP"/>
+    <button id="mute"      label="Wycisz"     action="key" key="KEY_MUTE"/>
+  </section>
+
+  <section id="channel" label=" Kanał ">
+    <button id="ch_minus" label="- Kanał" action="key" key="KEY_CHDOWN"/>
+    <button id="ch_plus"  label="+ Kanał" action="key" key="KEY_CHUP"/>
+  </section>
+  
+  <!-- Btn_per_row="3" = 3 przyciski w wierszu  -->
+  <section id="navigation" label=" Nawigacja " font="Blobmoji, 14" Btn_per_row="3">
+    <!-- Wiersz 1  --> 
+    <button id="app_netflix"  label="🎬 Netflix"  action="TvApp" AppID="3201907018807"/>
+    <button id="nav_up"    label="⬆️"  action="key" key="KEY_UP"/>
+    <button id="nav_home"  label="🏠"  bg="#d0cdef" action="key" key="KEY_HOME"/>
+    
+    <button id="nav_left"  label="⬅️ "  action="key" key="KEY_LEFT"/>    
+    <button id="nav_enter" label="OK"  font="Blobmoji, 16"  action="key" key="KEY_ENTER"/>
+    <button id="nav_right" label=" ➡️"  action="key" key="KEY_RIGHT"/>
+
+    <!-- Wiersz 3  -->
+    <button id="nav_back"  label="↩️ Wstecz"  action="key" key="KEY_RETURN"/>
+    <button id="nav_down"  label="⬇️"  action="key" key="KEY_DOWN"/>
+    <button id="nav_exit"  label="⏏️ EXIT"  action="key" key="KEY_EXIT"/>
+  </section>
+
+  <!-- Aplikacje TV: uruchamiane przez REST (:8001), ID zweryfikowane na TV  -->
+  <section id="apps" label=" Aplikacje TV (uruchamianie po ID) " Btn_per_row="3">
+    <button id="app_netflix"  label="🎬 Netflix"   action="TvApp" AppID="3201907018807"/>
+    <button id="app_youtube"  label="▶️ YouTube"  action="TvApp" AppID="111299001912"/>
+    <button id="app_prime"    label="📺 Prime Video" action="TvApp" AppID="3201910019365"/>
+    <button id="app_apple"    label="🍎 Apple TV"  action="TvApp" AppID="3201807016597"/>
+    <button id="app_disney"   label="✨ Disney+"   action="TvApp" AppID="MCmYXNxgcu.DisneyPlus"/>
+    <button id="app_browser"  label="🌐 Internet"  action="TvApp" AppID="3201907018784"/>
+  </section>
+</config>

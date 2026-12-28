@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  MenuConfig.xml - punkty menu interfejsu Samsung Smart Remote GUI
+  ===============================================================
+  Bardzo łatwe do rozszerzenia: wystarczy dodać jedną linijkę <item>.
+
+  Punkty menu (action):
+  * action="connect" -> połącz z telewizorem (dokładnie jak przycisk
+                       "Połącz z TV" z pliku ButtonConfig.xml)
+  * action="reload"  -> przeładuj GUI (ButtonConfig.xml + ten plik)
+                       - BEZ restartowania programu
+  * action="exit"    -> zakończ narzędzie
+
+  Linia rozdzielająca (bez akcji):
+  * <separator/>   (lub <item> bez atrybutu action)
+
+  Nowy element menu: <item id="..." label="..." action="..."/>
+-->
+<menu>
+  <item id="connect" label="Połącz z TV" action="connect"/>
+  <item id="reload" label="Przeładuj GUI" action="reload"/>
+  <separator/>
+  <item id="exit" label="Zakończ" action="exit"/>
+</menu>
