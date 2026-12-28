@@ -1,19 +1,18 @@
 # Samsung Smart Remote
 
-TV-Fernbedienung mit grafischer Benutzeroberfläche für Samsung Smart-TVs — Verbindung direkt über
-das lokale Netzwerk, ohne SmartThings-Cloud. Ein Samsung Smart TV (Tizen) im **selben LAN** wie der
-Rechner ist Voraussetzung, z. B. eine Samsung 2020er-TU-Serie.
+A graphical remote control for Samsung Smart TVs — direct connection over the local network, no
+SmartThings cloud required. A Samsung Smart TV (Tizen) in the **same LAN** as the computer is the
+prerequisite, e.g. a Samsung TU-series model from 2020.
 
-Getestet wurde es mit einem Samsung Smart TV 6 Series, Modell `GU55TU6979UXZG` (Baujahr 2020).
+Tested with a Samsung Smart TV 6 Series, model `GU55TU6979UXZG` (model year 2020).
 
-## Kompatibilität
+## Compatibility
 
-Theoretisch funktioniert das Tool auf jedem Samsung Smart TV (Tizen), der im selben LAN die
-LAN-Remote-Schnittstellen bereitstellt: WebSocket-Remote auf Port 8002 und REST-API auf Port 8001.
-Das trifft auf die Samsung-Tizen-Serien ab den 2016er-Modellen zu (z. B. TU- und neuere Reihen,
-dazu QLED-/NLED-Modelle). Die konkrete Testbasis ist der Samsung 6 Series 55
-(`GU55TU6979UXZG`, Baujahr 2020) — andere Modelle sind nicht getestet. Geräte vor der Tizen-Ära
-und Nicht-Samsung-Fernseher werden nicht unterstützt.
+Theoretically the tool works on any Samsung Smart TV (Tizen) that exposes the LAN remote interfaces
+in the same LAN: the WebSocket remote on port 8002 and the REST API on port 8001. That applies to
+Samsung's Tizen series from the 2016 models onward (e.g. the TU and newer series, plus QLED/NLED
+models). The concrete test basis is the Samsung 6 Series 55 (`GU55TU6979UXZG`, model year 2020);
+other models are untested. Devices from before the Tizen era and non-Samsung TVs are not supported.
 
 ## Features
 
